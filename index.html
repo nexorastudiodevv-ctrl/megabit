@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" id="htmlPage">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Privacy Policy for MegaBit - Optimization and Gaming Tools for Huawei devices.">
+    <meta name="author" content="Nexora Studio">
+    <title>MegaBit - Privacy Policy</title>
+    <link rel="icon" type="image/png" href="logo.png">
+    <style>
+        :root {
+            --neon-blue: #00f2ff;
+            --neon-purple: #bc13fe;
+            --dark-bg: #0a0b10;
+            --text-color: #e0e0e0;
+        }
+
+        body {
+            background-color: var(--dark-bg);
+            color: var(--text-color);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            border-top: 4px solid var(--neon-blue);
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(0, 242, 255, 0.1);
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+        }
+
+        h1 {
+            color: var(--neon-blue);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 0 0 4px var(--neon-blue);
+            font-size: 2.5rem;
+        }
+
+        .app-logo {
+            width: 60px;
+            height: 60px;
+            border-radius: 12px;
+            object-fit: contain;
+            box-shadow: 0 0 10px var(--neon-blue);
+        }
+
+        h2 {
+            color: var(--neon-purple);
+            border-inline-start: 3px solid var(--neon-purple);
+            padding-inline-start: 15px;
+            margin-top: 30px;
+            text-shadow: 0 0 2px var(--neon-purple);
+        }
+
+        p, li {
+            font-size: 1.1rem;
+            color: var(--text-color);
+        }
+
+        .highlight {
+            color: #fff;
+            text-shadow: 0 0 5px var(--neon-blue);
+            font-weight: bold;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            font-size: 0.9rem;
+            color: #999;
+            padding-bottom: 20px;
+        }
+
+        .lang-switch {
+            display: flex;
+            justify-content: flex-end;
+            margin-bottom: 10px;
+        }
+
+        #langBtn {
+            background: transparent;
+            border: 1px solid var(--neon-blue);
+            color: var(--neon-blue);
+            padding: 5px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-family: inherit;
+            transition: 0.3s;
+        }
+        #langBtn:hover { background: rgba(0, 242, 255, 0.1); }
+
+        #backToTop {
+            display: none;
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 99;
+            border: 2px solid var(--neon-blue);
+            outline: none;
+            background-color: transparent;
+            color: var(--neon-blue);
+            cursor: pointer;
+            padding: 10px 18px;
+            border-radius: 50%;
+            box-shadow: 0 0 10px var(--neon-blue);
+            transition: all 0.3s ease;
+            font-weight: bold;
+            font-size: 20px;
+        }
+        #backToTop:hover {
+            background-color: var(--neon-blue);
+            color: var(--dark-bg);
+            box-shadow: 0 0 20px var(--neon-blue);
+        }
+
+        /* ستايل الموبايل */
+        @media (max-width: 600px) {
+            .container { margin: 20px; }
+            h1 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="lang-switch">
+        <button id="langBtn" onclick="toggleLanguage()">English</button>
+    </div>
+    <h1>
+        <img src="logo.png" alt="Logo" class="app-logo">
+        MEGABIT
+    </h1>
+    <p id="subTitle" style="text-align: center;">سياسة الخصوصية | Privacy Policy</p>
+    <hr style="border: 0.5px solid rgba(0,242,255,0.2);">
+
+    <h2 id="h_1">1. مقدمة (Introduction)</h2>
+    <p id="p_1">مرحباً بك في <span class="highlight">MegaBit</span>. نحن نلتزم بأقصى معايير الشفافية وحماية خصوصية المستخدمين وفقاً لسياسات <span class="highlight">Huawei AppGallery</span>. توضح هذه السياسة كيفية جمع واستخدام البيانات التقنية لضمان أفضل تجربة أداء.</p>
+
+    <h2 id="h_2">2. البيانات التي يتم جمعها (Data Collection)</h2>
+    <p id="p_2">تطبيقنا يعتمد على خدمات <span class="highlight">Huawei Mobile Services (HMS)</span>. لغرض تحسين الأداء وعرض الإعلانات ذات الصلة، قد يتم الوصول إلى:</p>
+    <ul>
+        <li id="li_1"><span class="highlight">معرف الإعلانات المفتوح (OAID):</span> لتقديم إعلانات مخصصة عبر Huawei Petal Ads.</li>
+        <li id="li_2"><span class="highlight">معلومات الجهاز:</span> مثل طراز الجهاز، إصدار نظام التشغيل EMUI/HarmonyOS، وإعدادات اللغة.</li>
+        <li id="li_3"><span class="highlight">بيانات الاستخدام:</span> معلومات تقنية حول كيفية تفاعل التطبيق مع موارد الجهاز لتحسين سرعة الألعاب.</li>
+    </ul>
+
+    <h2 id="h_3">3. خدمات الطرف الثالث (Third-Party Services)</h2>
+    <p id="p_3">يستخدم التطبيق أدوات تطوير البرمجيات (SDKs) الرسمية من هواوي:</p>
+    <ul>
+        <li id="li_4"><strong>Huawei Petal Ads:</strong> لتقديم محتوى إعلاني يدعم استمرارية التطبيق المجانية.</li>
+        <li id="li_5"><strong>HMS Core:</strong> لضمان استقرار الوظائف التقنية داخل بيئة نظام هواوي.</li>
+    </ul>
+
+    <h2 id="h_4">4. حقوق المستخدم والتحكم (User Rights)</h2>
+    <p id="p_4">يمكن للمستخدمين التحكم في خصوصيتهم عبر إعدادات جهاز هواوي:</p>
+    <ul>
+        <li id="li_6">يمكنك تعطيل الإعلانات المخصصة أو إعادة تعيين معرف <span class="highlight">OAID</span> من خلال: الإعدادات > الخصوصية > الإعلانات.</li>
+        <li id="li_7">التطبيق لا يقوم بجمع أي معلومات تحديد هوية شخصية (PII) مثل الاسم أو البريد الإلكتروني بشكل تلقائي.</li>
+    </ul>
+
+    <h2 id="h_5">5. أمن البيانات (Data Security)</h2>
+    <p id="p_5">نحن نطبق إجراءات أمنية صارمة لضمان عدم تسريب البيانات التقنية. يتم معالجة البيانات بواسطة خوادم هواوي المؤمنة، ولا نقوم ببيع أو مشاركة أي بيانات مع أطراف خارجية غير مصرح لها.</p>
+
+    <h2 id="h_6">6. التواصل (Contact)</h2>
+    <p id="p_6">لأي استفسارات تتعلق بخصوصيتك، يمكنك التواصل مع فريق التطوير في <span class="highlight">Nexora Studio</span> عبر وسائل التواصل الرسمية المتاحة في صفحة المتجر.</p>
+</div>
+
+<div class="footer" id="footerText">
+    &copy; 2026 MegaBit - Powered by Nexora Studio. All Rights Reserved.
+</div>
+
+<button id="backToTop" title="العودة للأعلى">↑</button>
+
+<script>
+    const translations = {
+        ar: {
+            langBtn: "English",
+            subTitle: "سياسة الخصوصية | Privacy Policy",
+            h_1: "1. مقدمة",
+            p_1: "مرحباً بك في <span class='highlight'>MegaBit</span>. نحن نلتزم بأقصى معايير الشفافية وحماية خصوصية المستخدمين وفقاً لسياسات <span class='highlight'>Huawei AppGallery</span>.",
+            h_2: "2. البيانات التي يتم جمعها",
+            p_2: "تطبيقنا يعتمد على خدمات <span class='highlight'>Huawei Mobile Services (HMS)</span>. لغرض تحسين الأداء، قد يتم الوصول إلى:",
+            li_1: "<span class='highlight'>معرف الإعلانات المفتوح (OAID):</span> لتقديم إعلانات مخصصة عبر Huawei Petal Ads.",
+            li_2: "معلومات الجهاز: طراز الجهاز وإصدار النظام.",
+            li_3: "<span class='highlight'>بيانات الاستخدام:</span> معلومات تقنية حول كيفية تفاعل التطبيق مع موارد الجهاز.",
+            h_3: "3. خدمات الطرف الثالث",
+            p_3: "يستخدم التطبيق أدوات تطوير البرمجيات الرسمية من هواوي:",
+            li_4: "Huawei Petal Ads لتقديم المحتوى الإعلاني.",
+            li_5: "HMS Core لضمان استقرار الوظائف التقنية.",
+            h_4: "4. حقوق المستخدم",
+            p_4: "يمكن للمستخدمين التحكم في خصوصيتهم عبر إعدادات جهاز هواوي.",
+            li_6: "يمكنك تعطيل الإعلانات المخصصة من الإعدادات > الخصوصية > الإعلانات.",
+            li_7: "التطبيق لا يجمع معلومات تحديد الهوية الشخصية (PII).",
+            h_5: "5. أمن البيانات",
+            p_5: "نحن نطبق إجراءات أمنية صارمة لضمان عدم تسريب البيانات التقنية.",
+            h_6: "6. التواصل",
+            p_6: "لأي استفسارات، تواصل مع فريق <span class='highlight'>Nexora Studio</span> عبر المتجر."
+        },
+        en: {
+            langBtn: "العربية",
+            subTitle: "Privacy Policy | سياسة الخصوصية",
+            h_1: "1. Introduction",
+            p_1: "Welcome to <span class='highlight'>MegaBit</span>. We are committed to the highest standards of transparency and privacy in accordance with <span class='highlight'>Huawei AppGallery</span> policies.",
+            h_2: "2. Data Collection",
+            p_2: "Our application relies on <span class='highlight'>Huawei Mobile Services (HMS)</span>. To improve performance, we may access:",
+            li_1: "<span class='highlight'>Open Advertising ID (OAID):</span> To provide personalized ads via Huawei Petal Ads.",
+            li_2: "Device Information: Device model and system version.",
+            li_3: "<span class='highlight'>Usage Data:</span> Technical information about how the app interacts with device resources.",
+            h_3: "3. Third-Party Services",
+            p_3: "The app uses official Huawei Software Development Kits (SDKs):",
+            li_4: "Huawei Petal Ads for delivering ad content.",
+            li_5: "HMS Core to ensure technical stability.",
+            h_4: "4. User Rights",
+            p_4: "Users can control their privacy via Huawei device settings.",
+            li_6: "Disable personalized ads via Settings > Privacy > Ads.",
+            li_7: "The app does not collect Personally Identifiable Information (PII).",
+            h_5: "5. Data Security",
+            p_5: "We implement strict security measures to ensure no technical data leakage.",
+            h_6: "6. Contact",
+            p_6: "For any inquiries, contact the <span class='highlight'>Nexora Studio</span> team via the store."
+        }
+    };
+
+    let currentLang = 'ar';
+
+    function toggleLanguage() {
+        currentLang = currentLang === 'ar' ? 'en' : 'ar';
+        const html = document.getElementById('htmlPage');
+        
+        // تغيير الاتجاه واللغة
+        html.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+        html.lang = currentLang;
+        
+        // تحديث النصوص
+        document.getElementById('langBtn').innerText = translations[currentLang].langBtn;
+        document.getElementById('subTitle').innerText = translations[currentLang].subTitle;
+        
+        for (let key in translations[currentLang]) {
+            const el = document.getElementById(key);
+            if (el) el.innerHTML = translations[currentLang][key];
+        }
+    }
+
+    const backToTopBtn = document.getElementById("backToTop");
+
+    window.onscroll = function() {
+        if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+            backToTopBtn.style.display = "block";
+        } else {
+            backToTopBtn.style.display = "none";
+        }
+    };
+
+    backToTopBtn.onclick = function() {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    };
+</script>
+
+</body>
+</html>
